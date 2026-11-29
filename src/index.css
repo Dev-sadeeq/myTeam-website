@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-green: hsl(186, 98%, 17%);
+  --color-light-coral: hsl(0, 87%, 73%);
+  --color-myWhite: hsl(0, 0%, 100%);
+  --color-rapture-blue: hsl(179, 42%, 63%);
+  --color-police-blue: hsl(187, 41%, 29%);
+  --color-deep-Jungle-green: hsl(186, 100%, 14%);
+  --color-sacramento-State-Green: hsl(186, 96%, 10%);
+  --color-dark-green: hsl(186, 100%, 8%);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-police-blue)
+  }
+}
